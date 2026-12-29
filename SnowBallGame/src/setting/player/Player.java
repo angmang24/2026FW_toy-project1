@@ -1,4 +1,4 @@
-package Setting;
+package setting.player;
 
 
 
