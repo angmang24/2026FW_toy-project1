@@ -1,4 +1,4 @@
-package setting.server;
+package server;
 
 import java.io.*; // 입출력 관련 클래스
 import java.net.Socket; // 소켓 관련 클래스
