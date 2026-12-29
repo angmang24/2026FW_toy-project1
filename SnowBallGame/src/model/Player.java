@@ -5,16 +5,14 @@ package model;
 public class Player {
 	double HP;
 	double arrow_speed;
-	double snowb_size;
-	double snowb_power;
-
+	SnowBall snowball = new SnowBall();
 	
 	
 	
 	public Player(){
 		HP = 100;
 		arrow_speed = 10;
-		snowb_size = snowb_power = 1;
+		snowball.size = snowball.damage = 1;
 
 	}
 	public static void main(String[] args) {
@@ -41,7 +39,7 @@ class CarrotPlayer extends Player{
 }class HatPlayer extends Player{
 	HatPlayer(){
 		super();
-		snowb_power = snowb_size*1.15;
+		snowball.damage = snowball.size*1.15;
 	}
 
 }
